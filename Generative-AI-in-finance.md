@@ -65,3 +65,5 @@ If you have workflow, specific company information that you want this model to c
 
 How the ChatGPT is transforming financial analysis, enhancing efficiency, automating complex tasks, and unlocking deeper financial insights. Help to extract key trends, summarize insights, and streamline financial workflows. Explored how to build custom GPTs for specialized financial tasks, allow to automate processes, customize AI models, and optimized decision making in finance.  Be equipped to leverage AI for financial analysis, sutomate routine tasks, and stay ahead in an evolving industry. 
 
+## Link: Custom GPT Instructions
+
