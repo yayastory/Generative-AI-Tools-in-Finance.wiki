@@ -67,3 +67,5 @@ How the ChatGPT is transforming financial analysis, enhancing efficiency, automa
 
 ## Link: Custom GPT Instructions
 
+https://github.com/yayastory/Generative-AI-Tools-in-Finance/blob/main/Custom%20GPT%20Instructions.pdf
+
